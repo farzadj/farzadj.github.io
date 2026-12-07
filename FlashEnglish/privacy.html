@@ -27,7 +27,7 @@
       <section class="policy-hero">
         <span class="eyebrow">Privacy Policy</span>
         <h1>FlashEnglish Privacy Policy</h1>
-        <p class="lead">Last updated: May 13, 2026</p>
+        <p class="lead">Last updated: December 8, 2026</p>
       </section>
 
       <section class="policy-card">
@@ -43,7 +43,8 @@
           <li>study progress and local session state</li>
           <li>favorites and hard-card markers</li>
           <li>settings such as theme, interface language, learner language, speech, and study preferences</li>
-          <li>milestone and workflow progress</li>
+          <li>milestone and workflow progress, Leitner review schedules and review history</li>
+          <li>your optional profile name, avatar, daily goal and reminder time</li>
           <li>user-created flashcards and local edits to bundled content</li>
         </ul>
       </section>
@@ -55,8 +56,10 @@
       </section>
 
       <section class="policy-card">
-        <h2>4. Accounts</h2>
-        <p>FlashEnglish does not require a custom FlashEnglish account to use its core study features.</p>
+        <h2>4. Optional Google sign-in and cloud backup</h2>
+        <p>You can study without signing in. If you choose Google sign-in in Profile, Firebase Authentication identifies your backup account and the app displays the account email. When you select Back up, FlashEnglish uploads one snapshot of your study progress, profile, custom cards, edits, review schedules and eligible settings to your account in Firebase Storage. Each new backup replaces your previous snapshot.</p>
+        <p>Restore shows a preview before replacing local progress. Packs can be installed again on another device. Google Play purchases and device notification permission are managed separately.</p>
+        <p>Starting in version 1.0.15, FlashEnglish excludes its files from Android’s automatic backup and phone-to-phone transfer. To move your study progress, use Back up in Profile on your old phone, then sign in to the same account and choose Restore on your new phone. Earlier versions may also participate in Android system backups, depending on the device and its settings.</p>
       </section>
 
       <section class="policy-card">
@@ -80,6 +83,8 @@
         <p>Although FlashEnglish is offline-first, some flows may use the network for:</p>
         <ul>
           <li>Google Play Billing and subscription status through Google Play</li>
+          <li>optional Google sign-in and user-initiated backup transfers</li>
+          <li>retrieving optional content packs when a remote catalog is configured</li>
           <li>optional Firebase analytics events where enabled</li>
           <li>app distribution and updates through Google Play</li>
         </ul>
@@ -91,7 +96,8 @@
         <ul>
           <li>Google Play Services</li>
           <li>Google Play Billing</li>
-          <li>Firebase analytics where enabled</li>
+          <li>Firebase Authentication and Firebase Storage for optional cloud backup</li>
+          <li>Firebase Analytics where enabled</li>
           <li>GitHub Pages for this website</li>
         </ul>
       </section>
@@ -103,7 +109,9 @@
 
       <section class="policy-card">
         <h2>11. Data retention and deletion</h2>
-        <p>Because most app data is stored locally, uninstalling the app or clearing app storage can remove that local data from your device.</p>
+        <p>Because most app data is stored locally, uninstalling the app or clearing app storage can remove that local data from your device. To remove the cloud snapshot, open Profile, then Cloud backup, Backup options and Delete cloud backup. Signing out or uninstalling leaves the cloud copy in your backup account.</p>
+        <h3 id="delete-backup-account">Delete your FlashEnglish backup account</h3>
+        <p>To request deletion of your FlashEnglish sign-in record and cloud backup, email <a href="mailto:fj.gups@gmail.com?subject=Delete%20my%20FlashEnglish%20backup%20account">FlashEnglish support</a> from the Google address used for backup. You can also open these instructions under Backup options in Profile. Your Google account and the local progress on your devices are separate.</p>
       </section>
 
       <section class="policy-card">
