@@ -27,7 +27,11 @@
       <section class="policy-hero">
         <span class="eyebrow">Privacy Policy</span>
         <h1>FlashDeutsch Privacy Policy</h1>
-        <p class="lead">Last updated: July 9, 2026</p>
+        <p class="lead">Last updated <time datetime="2026-12-07">December 7, 2026</time></p>
+        <nav class="cta-row" aria-label="Android backup and account help">
+          <a class="button button-secondary" href="#android-cloud-backup">About Android cloud backup</a>
+          <a class="button button-secondary" href="#delete-backup-account">Delete your backup account</a>
+        </nav>
       </section>
 
       <section class="policy-card">
@@ -38,7 +42,7 @@
           <li>Android application ID: <code>com.fj.flashdeutsch</code></li>
           <li>Website: <code>https://farzadj.github.io/FlashDeutsch/</code></li>
         </ul>
-        <p>FlashDeutsch is an offline-first German learning app. The app does not require a FlashDeutsch account, and the core flashcard features do not depend on a custom FlashDeutsch backend server.</p>
+        <p>You can study offline in FlashDeutsch without signing in. On Android, you can choose to sign in with Google to save and restore a cloud backup.</p>
       </section>
 
       <section class="policy-card">
@@ -54,6 +58,10 @@
         </ul>
         <p>On Android, this data is stored with on-device app storage such as Room and DataStore. On iOS, this data is stored in the app's local device storage. Local app data may also be included in device backups if your Apple or Android device backup settings allow it.</p>
         <p>Uninstalling FlashDeutsch, clearing app storage, or resetting progress inside the app can remove local study data from your device, depending on the platform and backup settings.</p>
+        <h3 id="android-cloud-backup">Optional cloud backup on Android</h3>
+        <p>In <strong>Profile → Cloud backup</strong>, Firebase Authentication uses your Google sign-in to identify your FlashDeutsch backup account. The app shows your signed-in email address so you can check which account you are using.</p>
+        <p>When you choose <strong>Back up now</strong>, FlashDeutsch sends a copy of your custom flashcards and edits, favorites, study and review history, Leitner boxes and due dates, and learning preferences to Google’s Firebase Storage. The copy also includes your local profile name and avatar selection. Firebase stores it under your account ID and restricts access from the app to that account.</p>
+        <p>Each new backup replaces the previous one. To restore on another Android device, sign in with the same Google account. FlashDeutsch shows a preview and asks you to confirm before replacing the study data on that device.</p>
       </section>
 
       <section class="policy-card">
@@ -69,7 +77,7 @@
 
       <section class="policy-card">
         <h2>5. Analytics</h2>
-        <p>The Android app uses Firebase Analytics to understand app usage and stability. Analytics events can include screen views, study start and finish events, milestone openings, feature usage, and subscription status events. These events are designed to describe app behavior, not the full text of your custom flashcards.</p>
+        <p>FlashDeutsch uses Firebase Analytics on Android to understand how people use the app. For example, it records screens opened, study sessions started and finished, counts of answers and correct responses, milestones opened, and subscription status. FlashDeutsch keeps your sign-in email and the text of your flashcards out of these analytics events.</p>
         <p>The iOS app does not use Firebase Analytics in the current implementation. Apple and app store services may still provide aggregated reporting, diagnostics, and transaction information as part of their platforms.</p>
       </section>
 
@@ -100,6 +108,7 @@
         <ul>
           <li>Firebase Analytics on Android</li>
           <li>downloadable study pack manifest and pack files fetched from remote storage over HTTPS</li>
+          <li>optional Google sign-in and requests to check, save, restore or delete a cloud backup on Android</li>
           <li>Apple StoreKit and Google Play Billing subscription flows</li>
           <li>App Store and Google Play app distribution, updates, and subscription management</li>
           <li>the FlashDeutsch website hosted on GitHub Pages</li>
@@ -112,6 +121,7 @@
         <ul>
           <li>Firebase Analytics on Android</li>
           <li>remote storage/CDN hosting for downloadable study packs</li>
+          <li>Firebase Authentication for Google sign-in and Firebase Storage for private Android backups</li>
           <li>Apple App Store and StoreKit</li>
           <li>Google Play Billing</li>
           <li>GitHub Pages for this website</li>
@@ -126,7 +136,7 @@
 
       <section class="policy-card">
         <h2>12. Data sharing</h2>
-        <p>FlashDeutsch does not sell personal information through a custom FlashDeutsch server. Data may be shared with or processed by third-party services listed above when needed for analytics, purchases, app distribution, website hosting, fraud prevention, security, legal compliance, or platform requirements.</p>
+        <p>FlashDeutsch uses the services listed above to provide features such as analytics, purchases, app distribution and website hosting. If you use Android cloud backup, Google processes your sign-in and stores the backup you choose to upload. These services may also process information for fraud prevention, security, legal compliance or platform requirements. FlashDeutsch does not sell personal information through a custom FlashDeutsch server.</p>
       </section>
 
       <section class="policy-card">
@@ -137,6 +147,11 @@
           <li>You can subscribe, cancel, or manage Pro through Apple App Store or Google Play.</li>
           <li>You can uninstall the app to remove local app data from the device, subject to backup behavior.</li>
         </ul>
+        <h3>Delete a cloud backup</h3>
+        <p>On Android, open <strong>Profile → Cloud backup → Backup options (⋮) → Delete cloud backup</strong> and confirm. This removes the active cloud copy. You keep your backup account and the study data on your phone. Signing out or uninstalling the app leaves your cloud copy available for a future restore. Under the current Firebase Storage settings, a deleted backup file is recoverable for seven days.</p>
+        <h3 id="delete-backup-account">Delete your FlashDeutsch backup account</h3>
+        <p>Email <a href="mailto:fj.gups@gmail.com?subject=Delete%20my%20FlashDeutsch%20backup%20account">FlashDeutsch support at fj.gups@gmail.com</a> from the Google address you used for backup and ask us to delete your backup account. You can email us even after uninstalling the app. In the app, <strong>Profile → Cloud backup → Backup options (⋮) → Request account deletion</strong> opens these instructions.</p>
+        <p>We use your email to verify the request and remove your FlashDeutsch sign-in record from Firebase Authentication and your cloud backup from Firebase Storage. The seven-day recovery period applies to the deleted backup file. You keep your Google account and any local progress on your devices.</p>
       </section>
 
       <section class="policy-card">
@@ -151,12 +166,7 @@
 
       <section class="policy-card">
         <h2>16. Contact</h2>
-        <p>For project questions or privacy-related requests, use the project repository or issue tracker:</p>
-        <ul>
-          <li><a href="https://github.com/farzadj/FlashDeutsch" target="_blank" rel="noreferrer">GitHub repository</a></li>
-          <li><a href="https://github.com/farzadj/FlashDeutsch/issues" target="_blank" rel="noreferrer">GitHub issues</a></li>
-          <li><a href="./support.html">Support page</a></li>
-        </ul>
+        <p>For privacy questions or requests about your data, email <a href="mailto:fj.gups@gmail.com">fj.gups@gmail.com</a>. For general app help, visit the <a href="./support.html">FlashDeutsch support page</a>.</p>
       </section>
     </main>
 
